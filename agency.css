@@ -31,7 +31,7 @@ header, footer{
    width: 50px; 
 }
 .service{
-    height: 23%;
+    height: 30%;
     width: 30%;
 }
 .bouton{
@@ -55,15 +55,21 @@ header, footer{
     height: 100px;
     width: 100px;
 }
+.bloc .reseaux{
+    transition: 0.5s;
+}
 .reseaux{
     height: 50px;
     width: 50px;
+}
+.bloc .reseaux:hover{
+    transform: translateY(-10px);
 }
 i{
     color: white;
 }
 .Souscrire{
-    background-color: rgb(77, 1, 255);
+    background-color: white;
     height: 30px;
     width: 100px;
 }
